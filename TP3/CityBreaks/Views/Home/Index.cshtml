@@ -1,0 +1,20 @@
+﻿@model List<CityBreaks.Models.City>
+
+<h2>Cidades Turísticas</h2>
+
+@foreach (var cidade in Model)
+{
+    <div class="card mb-3">
+        <div class="card-body">
+            <h4>@cidade.Name (@cidade.Country.CountryName)</h4>
+            <ul>
+                @foreach (var propriedade in cidade.Properties)
+                {
+                    <li>
+                        <strong>@propriedade.Name</strong> - R$@propriedade.PricePerNight por noite
+                    </li>
+                }
+            </ul>
+        </div>
+    </div>
+}

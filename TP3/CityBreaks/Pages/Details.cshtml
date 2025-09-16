@@ -1,0 +1,10 @@
+﻿@model CityBreaks.Models.City
+
+<h2>@Model.Name (@Model.Country.CountryName)</h2>
+
+<ul>
+    @foreach (var prop in Model.Properties)
+    {
+        <li>@prop.Name - R$@prop.PricePerNight</li>
+    }
+</ul>

@@ -1,0 +1,230 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mauri\\source\\repos\\CityBreaks\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A3C5E370-5F23-4037-A5FC-702313838F8F}|CityBreaks.csproj|c:\\users\\mauri\\source\\repos\\citybreaks\\pages\\properties\\filterproperties.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A3C5E370-5F23-4037-A5FC-702313838F8F}|CityBreaks.csproj|solutionrelative:pages\\properties\\filterproperties.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3C5E370-5F23-4037-A5FC-702313838F8F}|CityBreaks.csproj|c:\\users\\mauri\\source\\repos\\citybreaks\\pages\\properties\\filterproperties.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3C5E370-5F23-4037-A5FC-702313838F8F}|CityBreaks.csproj|solutionrelative:pages\\properties\\filterproperties.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3C5E370-5F23-4037-A5FC-702313838F8F}|CityBreaks.csproj|c:\\users\\mauri\\source\\repos\\citybreaks\\services\\ipropertyfilterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3C5E370-5F23-4037-A5FC-702313838F8F}|CityBreaks.csproj|solutionrelative:services\\ipropertyfilterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3C5E370-5F23-4037-A5FC-702313838F8F}|CityBreaks.csproj|c:\\users\\mauri\\source\\repos\\citybreaks\\services\\propertyfilterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3C5E370-5F23-4037-A5FC-702313838F8F}|CityBreaks.csproj|solutionrelative:services\\propertyfilterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3C5E370-5F23-4037-A5FC-702313838F8F}|CityBreaks.csproj|c:\\users\\mauri\\source\\repos\\citybreaks\\services\\cityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3C5E370-5F23-4037-A5FC-702313838F8F}|CityBreaks.csproj|solutionrelative:services\\cityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3C5E370-5F23-4037-A5FC-702313838F8F}|CityBreaks.csproj|c:\\users\\mauri\\source\\repos\\citybreaks\\services\\ipropertyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3C5E370-5F23-4037-A5FC-702313838F8F}|CityBreaks.csproj|solutionrelative:services\\ipropertyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3C5E370-5F23-4037-A5FC-702313838F8F}|CityBreaks.csproj|c:\\users\\mauri\\source\\repos\\citybreaks\\services\\propertyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3C5E370-5F23-4037-A5FC-702313838F8F}|CityBreaks.csproj|solutionrelative:services\\propertyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3C5E370-5F23-4037-A5FC-702313838F8F}|CityBreaks.csproj|c:\\users\\mauri\\source\\repos\\citybreaks\\services\\icityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3C5E370-5F23-4037-A5FC-702313838F8F}|CityBreaks.csproj|solutionrelative:services\\icityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3C5E370-5F23-4037-A5FC-702313838F8F}|CityBreaks.csproj|c:\\users\\mauri\\source\\repos\\citybreaks\\models\\property.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3C5E370-5F23-4037-A5FC-702313838F8F}|CityBreaks.csproj|solutionrelative:models\\property.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3C5E370-5F23-4037-A5FC-702313838F8F}|CityBreaks.csproj|c:\\users\\mauri\\source\\repos\\citybreaks\\pages\\properties\\editproperty.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3C5E370-5F23-4037-A5FC-702313838F8F}|CityBreaks.csproj|solutionrelative:pages\\properties\\editproperty.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3C5E370-5F23-4037-A5FC-702313838F8F}|CityBreaks.csproj|c:\\users\\mauri\\source\\repos\\citybreaks\\pages\\properties\\editproperty.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A3C5E370-5F23-4037-A5FC-702313838F8F}|CityBreaks.csproj|solutionrelative:pages\\properties\\editproperty.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3C5E370-5F23-4037-A5FC-702313838F8F}|CityBreaks.csproj|c:\\users\\mauri\\source\\repos\\citybreaks\\pages\\properties\\createproperty.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3C5E370-5F23-4037-A5FC-702313838F8F}|CityBreaks.csproj|solutionrelative:pages\\properties\\createproperty.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3C5E370-5F23-4037-A5FC-702313838F8F}|CityBreaks.csproj|c:\\users\\mauri\\source\\repos\\citybreaks\\pages\\properties\\createproperty.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A3C5E370-5F23-4037-A5FC-702313838F8F}|CityBreaks.csproj|solutionrelative:pages\\properties\\createproperty.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FilterProperties.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\mauri\\source\\repos\\CityBreaks\\Pages\\Properties\\FilterProperties.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Properties\\FilterProperties.cshtml.cs",
+              "ToolTip": "C:\\Users\\mauri\\source\\repos\\CityBreaks\\Pages\\Properties\\FilterProperties.cshtml.cs",
+              "RelativeToolTip": "Pages\\Properties\\FilterProperties.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T06:26:53.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FilterProperties.cshtml",
+              "DocumentMoniker": "C:\\Users\\mauri\\source\\repos\\CityBreaks\\Pages\\Properties\\FilterProperties.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Properties\\FilterProperties.cshtml",
+              "ToolTip": "C:\\Users\\mauri\\source\\repos\\CityBreaks\\Pages\\Properties\\FilterProperties.cshtml",
+              "RelativeToolTip": "Pages\\Properties\\FilterProperties.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAcwAEAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-16T06:26:51.488Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IPropertyFilterService.cs",
+              "DocumentMoniker": "C:\\Users\\mauri\\source\\repos\\CityBreaks\\Services\\IPropertyFilterService.cs",
+              "RelativeDocumentMoniker": "Services\\IPropertyFilterService.cs",
+              "ToolTip": "C:\\Users\\mauri\\source\\repos\\CityBreaks\\Services\\IPropertyFilterService.cs",
+              "RelativeToolTip": "Services\\IPropertyFilterService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T06:25:25.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PropertyFilterService.cs",
+              "DocumentMoniker": "C:\\Users\\mauri\\source\\repos\\CityBreaks\\Services\\PropertyFilterService.cs",
+              "RelativeDocumentMoniker": "Services\\PropertyFilterService.cs",
+              "ToolTip": "C:\\Users\\mauri\\source\\repos\\CityBreaks\\Services\\PropertyFilterService.cs",
+              "RelativeToolTip": "Services\\PropertyFilterService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T06:25:09.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CityService.cs",
+              "DocumentMoniker": "C:\\Users\\mauri\\source\\repos\\CityBreaks\\Services\\CityService.cs",
+              "RelativeDocumentMoniker": "Services\\CityService.cs",
+              "ToolTip": "C:\\Users\\mauri\\source\\repos\\CityBreaks\\Services\\CityService.cs",
+              "RelativeToolTip": "Services\\CityService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T06:24:30.768Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IPropertyService.cs",
+              "DocumentMoniker": "C:\\Users\\mauri\\source\\repos\\CityBreaks\\Services\\IPropertyService.cs",
+              "RelativeDocumentMoniker": "Services\\IPropertyService.cs",
+              "ToolTip": "C:\\Users\\mauri\\source\\repos\\CityBreaks\\Services\\IPropertyService.cs",
+              "RelativeToolTip": "Services\\IPropertyService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T06:23:33.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PropertyService.cs",
+              "DocumentMoniker": "C:\\Users\\mauri\\source\\repos\\CityBreaks\\Services\\PropertyService.cs",
+              "RelativeDocumentMoniker": "Services\\PropertyService.cs",
+              "ToolTip": "C:\\Users\\mauri\\source\\repos\\CityBreaks\\Services\\PropertyService.cs",
+              "RelativeToolTip": "Services\\PropertyService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T06:23:07.732Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ICityService.cs",
+              "DocumentMoniker": "C:\\Users\\mauri\\source\\repos\\CityBreaks\\Services\\ICityService.cs",
+              "RelativeDocumentMoniker": "Services\\ICityService.cs",
+              "ToolTip": "C:\\Users\\mauri\\source\\repos\\CityBreaks\\Services\\ICityService.cs",
+              "RelativeToolTip": "Services\\ICityService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T06:23:16.326Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Property.cs",
+              "DocumentMoniker": "C:\\Users\\mauri\\source\\repos\\CityBreaks\\Models\\Property.cs",
+              "RelativeDocumentMoniker": "Models\\Property.cs",
+              "ToolTip": "C:\\Users\\mauri\\source\\repos\\CityBreaks\\Models\\Property.cs",
+              "RelativeToolTip": "Models\\Property.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T06:22:26.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EditProperty.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\mauri\\source\\repos\\CityBreaks\\Pages\\Properties\\EditProperty.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Properties\\EditProperty.cshtml.cs",
+              "ToolTip": "C:\\Users\\mauri\\source\\repos\\CityBreaks\\Pages\\Properties\\EditProperty.cshtml.cs",
+              "RelativeToolTip": "Pages\\Properties\\EditProperty.cshtml.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAgwAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T06:21:04.032Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EditProperty.cshtml",
+              "DocumentMoniker": "C:\\Users\\mauri\\source\\repos\\CityBreaks\\Pages\\Properties\\EditProperty.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Properties\\EditProperty.cshtml",
+              "ToolTip": "C:\\Users\\mauri\\source\\repos\\CityBreaks\\Pages\\Properties\\EditProperty.cshtml",
+              "RelativeToolTip": "Pages\\Properties\\EditProperty.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-16T06:21:00.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CreateProperty.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\mauri\\source\\repos\\CityBreaks\\Pages\\Properties\\CreateProperty.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Properties\\CreateProperty.cshtml.cs",
+              "ToolTip": "C:\\Users\\mauri\\source\\repos\\CityBreaks\\Pages\\Properties\\CreateProperty.cshtml.cs",
+              "RelativeToolTip": "Pages\\Properties\\CreateProperty.cshtml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAcAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T06:18:03.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CreateProperty.cshtml",
+              "DocumentMoniker": "C:\\Users\\mauri\\source\\repos\\CityBreaks\\Pages\\Properties\\CreateProperty.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Properties\\CreateProperty.cshtml",
+              "ToolTip": "C:\\Users\\mauri\\source\\repos\\CityBreaks\\Pages\\Properties\\CreateProperty.cshtml",
+              "RelativeToolTip": "Pages\\Properties\\CreateProperty.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-16T06:18:02.785Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

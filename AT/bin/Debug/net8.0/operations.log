@@ -1,0 +1,41 @@
+﻿2025-09-28 22:02:01 - ModelState inválido ao criar reserva: The Cliente field is required. | The PacoteTuristico field is required.
+2025-09-28 22:02:12 - ModelState inválido ao criar reserva: The Cliente field is required. | The PacoteTuristico field is required.
+2025-09-28 22:02:13 - ModelState inválido ao criar reserva: The Cliente field is required. | The PacoteTuristico field is required.
+2025-09-28 22:02:13 - ModelState inválido ao criar reserva: The Cliente field is required. | The PacoteTuristico field is required.
+2025-09-28 22:02:13 - ModelState inválido ao criar reserva: The Cliente field is required. | The PacoteTuristico field is required.
+2025-09-28 22:02:14 - ModelState inválido ao criar reserva: The Cliente field is required. | The PacoteTuristico field is required.
+2025-09-28 22:02:14 - ModelState inválido ao criar reserva: The Cliente field is required. | The PacoteTuristico field is required.
+2025-09-28 22:02:14 - ModelState inválido ao criar reserva: The Cliente field is required. | The PacoteTuristico field is required.
+2025-09-28 22:04:46 - DEBUG: OnPost iniciado
+2025-09-28 22:04:46 - DEBUG: Form data - ClienteId=2; PacoteId=2; Dias=9; DataReserva=28/09/2025 22:01:53
+2025-09-28 22:04:46 - DEBUG: ModelState inválido: The Cliente field is required. | The PacoteTuristico field is required.
+2025-09-28 22:04:46 - DEBUG: SaveChanges executado. Nova reserva Id=2
+2025-09-28 22:06:11 - DEBUG: OnPost iniciado
+2025-09-28 22:06:11 - DEBUG: Form data - ClienteId=2; PacoteId=2; Dias=11; DataReserva=28/09/2025 22:05:10
+2025-09-28 22:06:11 - DEBUG: ModelState inválido: The Cliente field is required. | The PacoteTuristico field is required.
+2025-09-28 22:06:11 - DEBUG: SaveChanges executado. Nova reserva Id=3
+2025-09-28 22:06:33 - DEBUG: OnPost iniciado
+2025-09-28 22:06:33 - DEBUG: Form data - ClienteId=2; PacoteId=1; Dias=1; DataReserva=28/09/2025 22:06:28
+2025-09-28 22:06:33 - DEBUG: ModelState inválido: The Cliente field is required. | The PacoteTuristico field is required.
+2025-09-28 22:06:33 - DEBUG: SaveChanges executado. Nova reserva Id=4
+2025-09-28 22:16:36 - Reserva marcada como excluída: Id=4; ClienteId=2; PacoteId=1; DeletedAt=2025-09-29T01:16:36.4716572Z
+2025-09-28 22:16:40 - Reserva marcada como excluída: Id=3; ClienteId=2; PacoteId=2; DeletedAt=2025-09-29T01:16:40.1666533Z
+2025-09-28 22:16:43 - Reserva marcada como excluída: Id=2; ClienteId=2; PacoteId=2; DeletedAt=2025-09-29T01:16:43.9111468Z
+2025-09-28 22:16:52 - ModelState inválido ao criar reserva: The Cliente field is required. | The PacoteTuristico field is required.
+2025-09-28 22:18:15 - ModelState inválido ao criar reserva: The Cliente field is required. | The PacoteTuristico field is required.
+2025-09-28 22:18:53 - ModelState inválido ao criar reserva: The Cliente field is required. | The PacoteTuristico field is required.
+2025-09-28 22:18:56 - ModelState inválido ao criar reserva: The Cliente field is required. | The PacoteTuristico field is required.
+2025-09-28 22:22:07 - Tentativa de criar reserva: ClienteId=2; PacoteId=1; Dias=9; TotalCalculado=11699,10
+2025-09-28 22:22:07 - Reserva criada: Id=5; ClienteId=2; PacoteId=1; Total=R$ 11.699,10
+2025-09-28 23:14:12 - Reserva marcada como excluída: Id=1; ClienteId=1; PacoteId=1; DeletedAt=2025-09-29T02:14:11.8094231Z
+2025-09-28 23:14:32 - Tentativa de criar reserva: ClienteId=1; PacoteId=2; Dias=11; TotalCalculado=10994,50
+2025-09-28 23:14:32 - Reserva criada: Id=6; ClienteId=1; PacoteId=2; Total=R$ 10.994,50
+2025-09-28 23:19:39 - Tentativa de criar reserva: ClienteId=2; PacoteId=1; Dias=1; TotalCalculado=1299,90
+2025-09-28 23:19:39 - Reserva criada: Id=7; ClienteId=2; PacoteId=1; Total=R$ 1.299,90
+2025-09-28 23:35:02 - Tentativa de criar reserva: ClienteId=1; PacoteId=1; Dias=16; TotalCalculado=20798,40
+2025-09-28 23:35:02 - Reserva criada: Id=1; ClienteId=1; PacoteId=1; Total=R$ 20.798,40
+2025-09-28 23:35:09 - OnPostSalvar start: Id(Page)=1; Reserva.Id=0; ClienteId=1; PacoteId=1
+2025-09-28 23:35:09 - Reserva atualizada: Id=1; ClienteId=1; PacoteId=1; Total=R$ 6.499,50
+2025-09-28 23:35:24 - Tentativa de criar reserva: ClienteId=2; PacoteId=2; Dias=31; TotalCalculado=30984,50
+2025-09-28 23:35:24 - Reserva criada: Id=2; ClienteId=2; PacoteId=2; Total=R$ 30.984,50
+2025-09-28 23:35:29 - Reserva marcada como excluída: Id=2; ClienteId=2; PacoteId=2; DeletedAt=2025-09-29T02:35:29.5019553Z

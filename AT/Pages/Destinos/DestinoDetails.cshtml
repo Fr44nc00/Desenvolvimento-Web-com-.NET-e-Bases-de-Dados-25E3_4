@@ -1,0 +1,46 @@
+﻿@page "{id:int}"
+@model AT.Pages.Destinos.DestinoDetailsModel
+@addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers
+
+<h3>Detalhes do Destino</h3>
+
+@if (Model.Destino == null)
+{
+    <div class="alert alert-warning">Destino não encontrado.</div>
+}
+else
+{
+    <dl class="row">
+        <dt class="col-sm-3">Id</dt>
+        <dd class="col-sm-9">@Model.Destino.Id</dd>
+
+        <dt class="col-sm-3">Nome</dt>
+        <dd class="col-sm-9">@Model.Destino.Nome</dd>
+
+        <dt class="col-sm-3">País</dt>
+        <dd class="col-sm-9">@Model.Destino.Pais</dd>
+
+        <dt class="col-sm-3">Pacotes</dt>
+        <dd class="col-sm-9">
+            @if (Model.Destino.PacoteDestinos == null || !Model.Destino.PacoteDestinos.Any())
+            {
+                <span>— nenhum pacote associado —</span>
+            }
+            else
+            {
+                <ul>
+                    @foreach (var pd in Model.Destino.PacoteDestinos)
+                    {
+                        <li>
+                            @pd.PacoteTuristico?.Titulo
+                            <span class="text-muted">(@pd.PacoteTuristico?.DataInicio.ToShortDateString())</span>
+                        </li>
+                    }
+                </ul>
+            }
+        </dd>
+    </dl>
+
+    <a asp-page="/Destinos/IndexDestino" class="btn btn-secondary">Voltar</a>
+    <a asp-page="/Destinos/EditDestino" asp-route-id="@Model.Destino.Id" class="btn btn-primary">Editar</a>
+}

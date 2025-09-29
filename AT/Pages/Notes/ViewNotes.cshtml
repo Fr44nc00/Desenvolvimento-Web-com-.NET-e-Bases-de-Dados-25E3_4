@@ -1,0 +1,69 @@
+﻿@page
+@model AT.Pages.Notes.ViewNotesModel
+@addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers
+
+<h3>Anotações (Notes)</h3>
+
+<div class="row g-3">
+    <div class="col-md-8">
+        <form method="post" asp-page-handler="Create" class="card p-3">
+            <div class="mb-2">
+                <label class="form-label">Título</label>
+                <input asp-for="NewNoteTitle" class="form-control" maxlength="100" />
+                <span asp-validation-for="NewNoteTitle" class="text-danger"></span>
+            </div>
+
+            <div class="mb-2">
+                <label class="form-label">Conteúdo</label>
+                <textarea asp-for="NewNoteContent" class="form-control" rows="6" maxlength="20000"></textarea>
+                <span asp-validation-for="NewNoteContent" class="text-danger"></span>
+            </div>
+
+            <div>
+                <button type="submit" class="btn btn-primary">Salvar Nota</button>
+            </div>
+        </form>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card p-3">
+            <h5>Arquivos</h5>
+            @if (Model.AvailableFiles == null || !Model.AvailableFiles.Any())
+            {
+                <div class="text-muted">Nenhum arquivo encontrado.</div>
+            }
+            else
+            {
+                <ul class="list-group">
+                    @foreach (var f in Model.AvailableFiles)
+                    {
+                        <li class="list-group-item d-flex justify-content-between align-items-start">
+                            <div>
+                                <a asp-page="./ViewNotes" asp-route-view="@f">@f</a>
+                            </div>
+                            <div>
+                                <form method="post" asp-page-handler="Delete" class="d-inline">
+                                    <input type="hidden" name="filename" value="@f" />
+                                    <button type="submit" class="btn btn-sm btn-danger" title="Excluir" onclick="return confirm('Excluir este arquivo?');">Excluir</button>
+                                </form>
+                            </div>
+                        </li>
+                    }
+                </ul>
+            }
+        </div>
+    </div>
+</div>
+
+@if (!string.IsNullOrEmpty(Model.SelectedFileName))
+{
+    <div class="card mt-3 p-3">
+        <h5>Visualizando: @Model.SelectedFileName</h5>
+        <pre style="white-space:pre-wrap;word-wrap:break-word;">@Html.Raw(System.Net.WebUtility.HtmlEncode(Model.SelectedFileContent))</pre>
+        <a asp-page="./ViewNotes" class="btn btn-sm btn-secondary">Fechar</a>
+    </div>
+}
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

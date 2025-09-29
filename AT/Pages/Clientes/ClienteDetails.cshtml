@@ -1,0 +1,70 @@
+﻿@page "{id:int}"
+@model AT.Pages.Clientes.ClienteDetailsModel
+@addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers
+@if (!string.IsNullOrEmpty(Model.ErrorMessage))
+{
+    <div class="alert alert-warning">@Model.ErrorMessage</div>
+}
+
+<h3>Detalhes do Cliente</h3>
+
+@if (Model.Cliente == null)
+{
+    <div class="alert alert-warning">Cliente não encontrado.</div>
+}
+else
+{
+    <dl class="row">
+        <dt class="col-sm-3">Id</dt>
+        <dd class="col-sm-9">@Model.Cliente.Id</dd>
+
+        <dt class="col-sm-3">Nome</dt>
+        <dd class="col-sm-9">@Model.Cliente.Nome</dd>
+
+        <dt class="col-sm-3">Email</dt>
+        <dd class="col-sm-9">@Model.Cliente.Email</dd>
+
+        <dt class="col-sm-3">Endereço</dt>
+        <dd class="col-sm-9">
+            @if (Model.Cliente.Endereco == null)
+            {
+                <span>— não informado —</span>
+            }
+            else
+            {
+                <div>@Model.Cliente.Endereco.Logradouro</div>
+                <div>@Model.Cliente.Endereco.Cidade - @Model.Cliente.Endereco.Estado</div>
+                <div>CEP: @Model.Cliente.Endereco.Cep</div>
+            }
+        </dd>
+
+        <dt class="col-sm-3">Reservas</dt>
+        <dd class="col-sm-9">
+            @if (Model.Cliente.Reservas == null || !Model.Cliente.Reservas.Any())
+            {
+                <span>— nenhuma reserva —</span>
+            }
+            else
+            {
+                <table class="table table-sm">
+                    <thead><tr><th>Id</th><th>Pacote</th><th>Data</th><th>Total</th><th></th></tr></thead>
+                    <tbody>
+                        @foreach (var r in Model.Cliente.Reservas)
+                        {
+                            <tr>
+                                <td>@r.Id</td>
+                                <td>@r.PacoteTuristico?.Titulo</td>
+                                <td>@r.DataReserva.ToString("g")</td>
+                                <td>@r.Total.ToString("C")</td>
+                                <td><a asp-page="/Reservas/ReservaDetails" asp-route-id="@r.Id" class="btn btn-sm btn-link">Detalhes</a></td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            }
+        </dd>
+    </dl>
+
+    <a asp-page="/Clientes/IndexCliente" class="btn btn-secondary">Voltar</a>
+    <a asp-page="/Clientes/EditCliente" asp-route-id="@Model.Cliente.Id" class="btn btn-primary">Editar</a>
+}

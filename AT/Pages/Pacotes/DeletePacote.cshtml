@@ -1,0 +1,49 @@
+﻿@page "{id:int}"
+@model AT.Pages.Pacotes.DeletePacoteModel
+@addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers
+
+<h3>Excluir Pacote</h3>
+
+@if (!string.IsNullOrEmpty(Model.ErrorMessage))
+{
+    <div class="alert alert-warning">@Model.ErrorMessage</div>
+}
+
+@if (Model.Pacote == null)
+{
+    <div class="alert alert-warning">Pacote não encontrado.</div>
+}
+else
+{
+    <div class="card p-3 mb-3">
+        <h5>Confirmar exclusão do pacote?</h5>
+
+        <dl class="row">
+            <dt class="col-sm-3">Id</dt>
+            <dd class="col-sm-9">@Model.Pacote.Id</dd>
+
+            <dt class="col-sm-3">Título</dt>
+            <dd class="col-sm-9">@Model.Pacote.Titulo</dd>
+
+            <dt class="col-sm-3">Data Início</dt>
+            <dd class="col-sm-9">@Model.Pacote.DataInicio.ToShortDateString()</dd>
+
+            <dt class="col-sm-3">Capacidade</dt>
+            <dd class="col-sm-9">@Model.Pacote.CapacidadeMaxima</dd>
+
+            <dt class="col-sm-3">Preço</dt>
+            <dd class="col-sm-9">@Model.Pacote.Preco.ToString("C")</dd>
+
+            <dt class="col-sm-3">Destinos associados</dt>
+            <dd class="col-sm-9">@((Model.Pacote.PacoteDestinos?.Count) ?? 0)</dd>
+
+            <dt class="col-sm-3">Reservas</dt>
+            <dd class="col-sm-9">@Model.ReservasCount</dd>
+        </dl>
+
+        <form method="post" class="d-inline">
+            <button type="submit" class="btn btn-danger" onclick="return confirm('Confirma exclusão deste pacote?');">Confirmar exclusão</button>
+        </form>
+        <a asp-page="/Pacotes/PacoteDetails" asp-route-id="@Model.Pacote.Id" class="btn btn-secondary">Voltar</a>
+    </div>
+}

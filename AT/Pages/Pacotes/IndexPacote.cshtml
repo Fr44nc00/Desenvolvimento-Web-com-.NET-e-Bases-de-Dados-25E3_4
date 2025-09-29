@@ -1,0 +1,47 @@
+﻿@page
+@model AT.Pages.Pacotes.IndexPacoteModel
+@addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers
+
+<h2>Pacotes</h2>
+
+<div class="mb-3 d-flex">
+    <a asp-page="/Pacotes/CreatePacote" class="btn btn-primary me-2">Novo Pacote</a>
+    <a asp-page="/Pacotes/IndexPacote" class="btn btn-outline-secondary">Atualizar</a>
+</div>
+
+<table class="table table-striped table-hover">
+    <thead>
+        <tr>
+            <th>Título</th>
+            <th>Início</th>
+            <th>Preço</th>
+            <th>Destinos</th>
+            <th>Qtd Destinos</th>
+            <th class="text-end">Ações</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var p in Model.Pacotes)
+        {
+            <tr>
+                <td>@p.Titulo</td>
+                <td>@p.DataInicio.ToShortDateString()</td>
+                <td>@p.Preco.ToString("C")</td>
+                <td>
+                    @{
+                        var nomes = p.PacoteDestinos?.Select(pd => pd.Destino?.Nome).Where(n => !string.IsNullOrEmpty(n));
+                        var display = nomes != null && nomes.Any() ? string.Join(", ", nomes) : "— nenhum —";
+                    }
+                    @display
+                </td>
+                <td>@(p.PacoteDestinos?.Count ?? 0)</td>
+                <td class="text-end">
+                    <a asp-page="/Pacotes/PacoteDetails" asp-route-id="@p.Id" class="btn btn-sm btn-outline-secondary me-1">Detalhes</a>
+                    <a asp-page="/Pacotes/EditPacote" asp-route-id="@p.Id" class="btn btn-sm btn-outline-primary me-1">Editar</a>
+                    <a asp-page="/Pacotes/DeletePacote" asp-route-id="@p.Id" class="btn btn-sm btn-outline-danger"
+                       onclick="return confirm('Confirma exclusão deste pacote?');">Excluir</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

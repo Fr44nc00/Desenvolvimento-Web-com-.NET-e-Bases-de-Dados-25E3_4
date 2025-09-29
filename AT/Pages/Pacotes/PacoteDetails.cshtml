@@ -1,0 +1,49 @@
+﻿@page "{id:int}"
+@model AT.Pages.Pacotes.PacoteDetailsModel
+@addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers
+
+<h3>Detalhes do Pacote</h3>
+
+@if (Model.Pacote == null)
+{
+    <div class="alert alert-warning">Pacote não encontrado.</div>
+}
+else
+{
+    <dl class="row">
+        <dt class="col-sm-3">Id</dt>
+        <dd class="col-sm-9">@Model.Pacote.Id</dd>
+
+        <dt class="col-sm-3">Título</dt>
+        <dd class="col-sm-9">@Model.Pacote.Titulo</dd>
+
+        <dt class="col-sm-3">Data Início</dt>
+        <dd class="col-sm-9">@Model.Pacote.DataInicio.ToShortDateString()</dd>
+
+        <dt class="col-sm-3">Capacidade Máxima</dt>
+        <dd class="col-sm-9">@Model.Pacote.CapacidadeMaxima</dd>
+
+        <dt class="col-sm-3">Preço (diária)</dt>
+        <dd class="col-sm-9">@Model.Pacote.Preco.ToString("C")</dd>
+
+        <dt class="col-sm-3">Destinos</dt>
+        <dd class="col-sm-9">
+            @if (Model.Pacote.PacoteDestinos == null || !Model.Pacote.PacoteDestinos.Any())
+            {
+                <span>— nenhum —</span>
+            }
+            else
+            {
+                <ul>
+                    @foreach (var d in Model.Pacote.PacoteDestinos.Select(pd => pd.Destino))
+                    {
+                        <li>@d.Nome (@d.Pais)</li>
+                    }
+                </ul>
+            }
+        </dd>
+    </dl>
+
+    <a asp-page="/Pacotes/IndexPacote" class="btn btn-secondary">Voltar</a>
+    <a asp-page="/Pacotes/EditPacote" asp-route-id="@Model.Pacote.Id" class="btn btn-primary">Editar</a>
+}

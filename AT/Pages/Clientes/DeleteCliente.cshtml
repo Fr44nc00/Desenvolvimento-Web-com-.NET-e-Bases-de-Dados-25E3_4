@@ -1,0 +1,54 @@
+﻿@page "{id:int}"
+@model AT.Pages.Clientes.DeleteClienteModel
+@addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers
+
+<h3>Excluir Cliente</h3>
+
+@if (!string.IsNullOrEmpty(Model.ErrorMessage))
+{
+    <div class="alert alert-warning">@Model.ErrorMessage</div>
+}
+
+@if (Model.Cliente == null)
+{
+    <div class="alert alert-warning">Cliente não encontrado.</div>
+}
+else
+{
+    <div class="card p-3 mb-3">
+        <h5>Confirma exclusão do cliente?</h5>
+
+        <dl class="row">
+            <dt class="col-sm-3">Id</dt>
+            <dd class="col-sm-9">@Model.Cliente.Id</dd>
+
+            <dt class="col-sm-3">Nome</dt>
+            <dd class="col-sm-9">@Model.Cliente.Nome</dd>
+
+            <dt class="col-sm-3">Email</dt>
+            <dd class="col-sm-9">@Model.Cliente.Email</dd>
+
+            <dt class="col-sm-3">Endereço</dt>
+            <dd class="col-sm-9">
+                @if (Model.Cliente.Endereco == null)
+                {
+                    <span>— não informado —</span>
+                }
+                else
+                {
+                    <div>@Model.Cliente.Endereco.Logradouro</div>
+                    <div>@Model.Cliente.Endereco.Cidade - @Model.Cliente.Endereco.Estado</div>
+                    <div>CEP: @Model.Cliente.Endereco.Cep</div>
+                }
+            </dd>
+
+            <dt class="col-sm-3">Reservas</dt>
+            <dd class="col-sm-9">@((Model.Cliente.Reservas?.Count) ?? 0)</dd>
+        </dl>
+
+        <form method="post" class="d-inline">
+            <button type="submit" class="btn btn-danger">Confirmar exclusão</button>
+        </form>
+        <a asp-page="/Clientes/ClienteDetails" asp-route-id="@Model.Cliente.Id" class="btn btn-secondary">Voltar</a>
+    </div>
+}

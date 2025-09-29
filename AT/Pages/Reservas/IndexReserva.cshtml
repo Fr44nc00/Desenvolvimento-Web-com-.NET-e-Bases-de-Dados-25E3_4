@@ -1,0 +1,41 @@
+﻿@page
+@model AT.Pages.Reservas.IndexReservaModel
+@addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers
+
+<h3>Reservas</h3>
+
+<div class="mb-3 d-flex">
+    <a asp-page="/Reservas/CreateReserva" class="btn btn-primary me-2">Nova Reserva</a>
+    <a asp-page="/Reservas/IndexReserva" class="btn btn-outline-secondary">Atualizar</a>
+</div>
+
+@if (Model.Reservas == null || !Model.Reservas.Any())
+{
+    <div class="alert alert-info">Nenhuma reserva encontrada.</div>
+}
+else
+{
+    <table class="table table-sm table-striped table-hover">
+        <thead>
+            <tr><th>Id</th><th>Cliente</th><th>Pacote</th><th>Data</th><th>Total</th><th class="text-end">Ações</th></tr>
+        </thead>
+        <tbody>
+            @foreach (var r in Model.Reservas)
+            {
+                <tr>
+                    <td>@r.Id</td>
+                    <td>@r.Cliente?.Nome</td>
+                    <td>@r.PacoteTuristico?.Titulo</td>
+                    <td>@r.DataReserva.ToString("g")</td>
+                    <td>@r.Total.ToString("C")</td>
+                    <td class="text-end">
+                        <a asp-page="/Reservas/ReservaDetails" asp-route-id="@r.Id" class="btn btn-sm btn-outline-secondary me-1">Detalhes</a>
+                        <a asp-page="/Reservas/EditReserva" asp-route-id="@r.Id" class="btn btn-sm btn-outline-primary me-1">Editar</a>
+                        <a asp-page="/Reservas/DeleteReserva" asp-route-id="@r.Id" class="btn btn-sm btn-outline-danger"
+                           onclick="return confirm('Confirma exclusão desta reserva?');">Excluir</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}

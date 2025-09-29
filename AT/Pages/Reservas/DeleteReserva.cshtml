@@ -1,0 +1,38 @@
+﻿@page "{id:int}"
+@model AT.Pages.Reservas.DeleteReservaModel
+@addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers
+
+<h3>Excluir Reserva</h3>
+
+@if (Model.Reserva == null)
+{
+    <div class="alert alert-warning">Reserva não encontrada.</div>
+}
+else
+{
+    <div class="card p-3 mb-3">
+        <h5>Confirmar exclusão da reserva?</h5>
+
+        <dl class="row">
+            <dt class="col-sm-3">Id</dt>
+            <dd class="col-sm-9">@Model.Reserva.Id</dd>
+
+            <dt class="col-sm-3">Cliente</dt>
+            <dd class="col-sm-9">@Model.Reserva.Cliente?.Nome</dd>
+
+            <dt class="col-sm-3">Pacote</dt>
+            <dd class="col-sm-9">@Model.Reserva.PacoteTuristico?.Titulo</dd>
+
+            <dt class="col-sm-3">Data</dt>
+            <dd class="col-sm-9">@Model.Reserva.DataReserva.ToString("g")</dd>
+
+            <dt class="col-sm-3">Total</dt>
+            <dd class="col-sm-9">@Model.Reserva.Total.ToString("C")</dd>
+        </dl>
+
+        <form method="post" class="d-inline">
+            <button type="submit" class="btn btn-danger" onclick="return confirm('Confirma exclusão desta reserva?');">Confirmar exclusão</button>
+        </form>
+        <a asp-page="/Reservas/IndexReserva" class="btn btn-secondary">Voltar</a>
+    </div>
+}

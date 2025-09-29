@@ -1,0 +1,56 @@
+﻿@page
+@model AT.Pages.Clientes.IndexClienteModel
+@addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers
+
+<h3>Clientes</h3>
+
+<div class="mb-3 d-flex">
+    <form method="get" class="d-flex">
+        <input name="search" value="@Model.Search" class="form-control me-2" placeholder="Pesquisar por nome" />
+        <button type="submit" class="btn btn-outline-primary me-2">Pesquisar</button>
+        <a asp-page="/Clientes/IndexCliente" class="btn btn-outline-secondary me-2">Limpar</a>
+    </form>
+
+    <div class="ms-auto">
+        <a asp-page="/Clientes/CreateCliente" class="btn btn-primary me-2">Novo Cliente</a>
+        <a asp-page="/Clientes/IndexCliente" class="btn btn-outline-secondary">Atualizar</a>
+    </div>
+</div>
+
+@if (Model.Clientes == null || !Model.Clientes.Any())
+{
+    <div class="alert alert-info">Nenhum cliente encontrado.</div>
+}
+else
+{
+    <table class="table table-sm table-striped table-hover">
+        <thead>
+            <tr>
+                <th>Nome</th>
+                <th>Email</th>
+                <th>Cidade</th>
+                <th>Estado</th>
+                <th class="text-center">#Reservas</th>
+                <th class="text-end">Ações</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var c in Model.Clientes)
+            {
+                <tr>
+                    <td>@c.Nome</td>
+                    <td>@c.Email</td>
+                    <td>@c.Endereco?.Cidade</td>
+                    <td>@c.Endereco?.Estado</td>
+                    <td class="text-center">@((c.Reservas?.Count) ?? 0)</td>
+                    <td class="text-end">
+                        <a asp-page="/Clientes/ClienteDetails" asp-route-id="@c.Id" class="btn btn-sm btn-outline-secondary me-1">Detalhes</a>
+                        <a asp-page="/Clientes/EditCliente" asp-route-id="@c.Id" class="btn btn-sm btn-outline-primary me-1">Editar</a>
+                        <a asp-page="/Clientes/DeleteCliente" asp-route-id="@c.Id" class="btn btn-sm btn-outline-danger"
+                           onclick="return confirm('Confirma exclusão deste cliente?');">Excluir</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}

@@ -1,0 +1,30 @@
+﻿@page "{id:int}"
+@model AT.Pages.Destinos.EditDestinoModel
+@addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers
+
+<h3>Editar Destino</h3>
+
+<form method="post" class="row g-3">
+    <input type="hidden" asp-for="Destino.Id" />
+
+    <div class="col-md-8">
+        <label class="form-label">Nome</label>
+        <input asp-for="Destino.Nome" class="form-control" />
+        <span asp-validation-for="Destino.Nome" class="text-danger"></span>
+    </div>
+
+    <div class="col-md-4">
+        <label class="form-label">País</label>
+        <input asp-for="Destino.Pais" class="form-control" />
+        <span asp-validation-for="Destino.Pais" class="text-danger"></span>
+    </div>
+
+    <div class="col-12">
+        <button type="submit" class="btn btn-primary">Salvar</button>
+        <a asp-page="/Destinos/DestinoDetails" asp-route-id="@Model.Destino.Id" class="btn btn-secondary">Cancelar</a>
+    </div>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
